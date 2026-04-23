@@ -2,6 +2,28 @@
 
 A Flutter application developed as a technical assessment. It fetches a list of posts from a public API and displays them with a seamless transition to a details screen. 
 
+## Getting Started
+
+Follow these steps to run the project locally:
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Masayoshl/post_test.git
+ 
+
+2. **Install dependencies:**
+   ```bash
+   flutter pub get
+
+3. **Run the application:**
+    ```bash
+    flutter run
+
+4. **Run Tests:**
+    ```bash
+    flutter test
+
+
 ## Key Features
 
 * **Feed Screen:** Displays a list of posts fetched via REST API.
@@ -17,6 +39,8 @@ A Flutter application developed as a technical assessment. It fetches a list of 
 * **State Management:** `flutter_bloc`
 * **Networking:** `dio`
 * **Routing:** `go_router`
+
+
 
 ## Architecture & Project Structure
 
